@@ -7,6 +7,7 @@ category: "AI"
 discipline: "Interdisciplinary"
 status: "live"
 url: "https://agi.alignment.id/p/recursive-alignment-improving-alignment/"
+repo: "https://github.com/AIignment/recursive-alignment-improving-alignment"
 tags:
   - agihome/program
   - agihome/discipline/interdisciplinary
